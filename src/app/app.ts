@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { HeaderHeuristicaComponent } from "./features/heuristicas/header-heuristica/header-heuristica";
 
 @Component({
   selector: 'app-root',
